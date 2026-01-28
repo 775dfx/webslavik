@@ -1,0 +1,12 @@
+.benefits__grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.benefit .title {
+  color: var(--color-text-light);
+}
+@media (max-width: 960px) {
+  .benefits__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .benefits__grid { grid-template-columns: 1fr; }
+}

@@ -1,0 +1,24 @@
+.gallery {
+  background: var(--color-bg-dark);
+}
+.gallery__grid {
+  grid-template-columns: repeat(3, 1fr);
+}
+.gallery__item {
+  border-radius: var(--radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-soft);
+  transition: transform var(--transition), box-shadow var(--transition), filter var(--transition);
+  cursor: zoom-in;
+}
+.gallery__item:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-hover);
+  filter: saturate(1.05) contrast(1.05);
+}
+@media (max-width: 960px) {
+  .gallery__grid { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 640px) {
+  .gallery__grid { grid-template-columns: 1fr; }
+}
